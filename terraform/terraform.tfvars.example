@@ -1,0 +1,6 @@
+aws_region  = "ap-south-1"
+project_name = "automated-s3-backup"
+# Replace with a globally unique S3 bucket name
+bucket_name = "replace-with-your-unique-bucket-name"
+# Replace with your notification email
+sns_email = "your-email@example.com"

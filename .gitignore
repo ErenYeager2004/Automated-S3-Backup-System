@@ -1,0 +1,48 @@
+# Terraform
+
+**/.terraform/*
+
+*.tfstate
+
+*.tfstate.*
+
+*.tfplan
+
+crash.log
+
+terraform.tfvars
+
+# Secrets and credentials
+
+.env
+
+*.pem
+
+*.key
+
+credentials
+
+# Local backups and restored data
+
+backups/
+
+restored/
+
+logs/
+
+# Python
+
+__pycache__/
+
+*.pyc
+
+venv/
+
+.venv/
+
+# Temporary files
+
+*.tmp
+
+.DS_Store
+ 
